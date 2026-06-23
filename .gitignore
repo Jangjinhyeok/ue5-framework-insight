@@ -5,3 +5,6 @@
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Two-CLI process artifact (local-only, not part of the analysis repo)
+RESULT.md
